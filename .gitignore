@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+build/
+runs/
+rank-kit/
+upstream/
+*.exe
+*.dll
+*.so
+*.bin
+*.log
